@@ -1,0 +1,8 @@
+NOTAS.md
+original/
+brutos/
+lab/
+*.zip
+.env*
+.vercel/
+node_modules/
